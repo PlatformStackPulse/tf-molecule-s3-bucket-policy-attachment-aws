@@ -7,7 +7,7 @@
 # CloudFront distribution exist, breaking the bucket -> CDN -> policy cycle.
 # -----------------------------------------------------------------------------
 module "policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git?ref=98159cefe17c2161ee6a25618cd63fbc794e4741"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git?ref=v1.1.0"
 
   context   = module.this.context
   bucket_id = var.bucket_id
