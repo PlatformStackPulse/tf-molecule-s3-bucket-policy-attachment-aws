@@ -21,14 +21,14 @@ bucket.
   interface for consistent naming and tagging.
 - **Enable/disable switch** — set `enabled = false` (directly or via `context`) to create
   no resources while keeping the module in the configuration.
-- **SHA-pinned atom source** — the underlying policy atom is pinned to an immutable commit
+- **Tag-pinned atom source** — the underlying policy atom is pinned to a release tag
   for reproducible builds.
 
 ## Usage
 
 ```hcl
 module "bucket_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-s3-bucket-policy-attachment-aws.git?ref=<commit-sha>"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-s3-bucket-policy-attachment-aws.git?ref=v1.0.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -67,7 +67,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_policy"></a> [policy](#module\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git | 98159cefe17c2161ee6a25618cd63fbc794e4741 |
+| <a name="module_policy"></a> [policy](#module\_policy) | git::https://github.com/PlatformStackPulse/tf-atom-s3-bucket-policy-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
